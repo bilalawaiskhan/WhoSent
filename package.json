@@ -1,0 +1,11 @@
+{
+  "name": "whosent",
+  "private": true,
+  "scripts": {
+    "test": "node test.cjs chrome",
+    "screenshots": "node test.cjs chrome --screenshots"
+  },
+  "devDependencies": {
+    "playwright": "1.66.1"
+  }
+}

@@ -1,0 +1,21 @@
+.ws-address .ws-text strong { font-weight:700 }
+.ws-address {
+  display:inline-flex !important;
+  align-items:center;
+  vertical-align:middle;
+  margin-inline:3px 6px;
+  padding:0 4px;
+  border-radius:5px;
+  font:500 12px/19px Arial,sans-serif;
+  white-space:nowrap;
+  max-width: min(23vw, 265px);
+  min-width:0;
+  unicode-bidi:isolate;
+}
+.ws-text { overflow:hidden; text-overflow:ellipsis }
+.ws-tint { background:#d6f6ec; color:#075d50 }
+.ws-address button {
+  padding:0 2px; margin:0 0 0 3px; background:transparent;
+  border:none; color:inherit; font:15px/18px Arial,sans-serif; cursor:pointer;
+}
+.ws-address button:hover { background:#8883; border-radius:3px }

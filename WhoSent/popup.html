@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>WhoSent settings</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header><img src="48.png" width="34" height="34" alt=""><h1>WhoSent</h1>
+<label><span id="status">On</span><input type="checkbox" id="enabled" aria-label="Enable WhoSent"></label></header>
+<main>
+<section>
+<h2>Inbox preview</h2>
+<div class="mail"><span class="avatar">V</span><div><strong id="name">Victor Von Doom</strong><span id="address"></span>
+<div class="subject">Friday meeting notes</div></div></div>
+</section>
+<fieldset>
+<legend>Display</legend>
+<label><input type="radio" name="mode" value="domain">Name + domain</label>
+<label><input type="radio" name="mode" value="full">Name + full email</label>
+<label><input type="radio" name="mode" value="only">Name + full email (bold domain)</label>
+</fieldset>
+<div class="options">
+<label>Inbox and other lists<input type="checkbox" id="inbox"></label>
+<label>Sent folder<input type="checkbox" id="sent"></label>
+<label>Highlight addresses<input type="checkbox" id="highlight"></label>
+<label>Show copy button<input type="checkbox" id="copy"></label>
+</div>
+</main>
+<footer><svg width="14" height="14" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="4" y="9" width="12" height="9" rx="2"/><path d="M6 9V6a4 4 0 0 1 8 0v3"/></svg>Settings saved on this device</footer>
+<script src="defaults.js"></script>
+<script src="popup.js"></script>
+</body></html>

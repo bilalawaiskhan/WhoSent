@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "WhoSent",
+  "version": "0.1.1",
+  "description": "See email domains or full addresses in Gmail's message lists and Sent folder.",
+  "permissions": ["storage"],
+  "icons": {"16":"16.png","32":"32.png","48":"48.png","128":"128.png"},
+  "action": {"default_title":"WhoSent settings","default_popup":"popup.html"},
+  "content_scripts": [{
+    "matches": ["https://mail.google.com/mail/*"],
+    "js": ["defaults.js","gmail.js"],
+    "css": ["gmail.css"]
+  }]
+}
